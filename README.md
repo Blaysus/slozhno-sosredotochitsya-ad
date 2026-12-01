@@ -1,0 +1,1 @@
+https://github.com/Blaysus/slozhno-sosredotochitsya-ad/

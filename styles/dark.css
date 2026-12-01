@@ -1,0 +1,13 @@
+:root.theme-dark {
+  color-scheme: dark;
+  --background-color: #000028;
+  --background-image: url("../images/cover-image-dark.png");
+  --text-color: #f1b2ce;
+  --heading-color: var(--neon-color);
+  --display-color: #db00ff;
+  --accent-color: var(--neon-color);
+  --decor-text-color: var(--background-color);
+  --interface-color: var(--neon-color);
+  --hover-color: rgb(255 0 112 / 40%);
+  --indicator-display: flex;
+}
